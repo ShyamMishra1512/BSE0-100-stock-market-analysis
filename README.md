@@ -26,7 +26,7 @@ Used SQL to analyse:
 - Top and bottom-performing companies.
 
 ### 3. Power BI Dashboard
-![BSE 100 Power BI Dashboard](BSE_dashboard)
+![BSE 100 Power BI Dashboard](BSE_dashboard.png)
 Developed an interactive dashboard featuring:
 - Key dataset metrics.
 - Daily and yearly closing price trends.
