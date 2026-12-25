@@ -52,6 +52,28 @@ Overall price return was calculated as:
 
 To apply SQL-based data analysis and Power BI visualisation techniques to historical equity market data and develop practical financial analytics skills.
 
+## Key Findings
+
+Based on the overall price-change analysis:
+
+**Top Performing Companies**
+- One 97 Communications Ltd. – +115.44%
+- TVS Motor Company – +68.44%
+- Federal Bank – +67.88%
+- Divi's Laboratories – +64.83%
+- Adani Power – +59.74%
+
+**Lowest Performing Companies**
+- Tata Motors Passenger Vehicles Ltd. – -68.21%
+- Suzlon Energy – -49.45%
+- ITC – -45.63%
+- REC – -45.48%
+- PB Fintech – -41.05%
+
+**Methodology:** Overall price change was calculated using each company's first and last available closing prices in the dataset.
+
+*Note: These are observed price changes, not dividend-adjusted total returns. Corporate-action adjustments have not yet been independently verified.*
+
 ## Disclaimer
 
 This project is for educational and analytical purposes only. It does not constitute investment advice.
