@@ -101,6 +101,17 @@ The adjusted market analysis combines the two Tata Motors entities into one shar
 
 After incorporating the selected demerger adjustments:
 
+- Suzlon Energy Ltd. – −49.45%
+- REC Limited – −45.48%
+- ITC (Adjusted) – −42.21%
+- PB Fintech Limited – −41.05%
+- Havells India Limited – −38.21%
+- Tata Consultancy Services Limited – −37.15%
+- Jio Financial Services Limited – −36.56%
+- Trent Limited – −36.50%
+- Godrej Consumer Products Limited – −36.49%
+- Varun Beverages Ltd. – −33.95%
+
 - **Company groups analysed:** 99
 - **Average price return:** +2.15%
 - **Median price return:** +2.03%
