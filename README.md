@@ -77,6 +77,12 @@ Selected adjustments were made to account for the demergers of Tata Motors and I
 
 The adjusted market analysis combines the two Tata Motors entities into one shareholder-level group, resulting in 99 company groups.
 
+Additional corporate-action checks were conducted for identified bonus issues and stock splits involving companies such as HDFC Bank, Bajaj Finance, Nestlé India, Adani Power, Ashok Leyland, Pidilite Industries, Wipro, Kotak Mahindra Bank and Shriram Finance.
+
+Historical price patterns around these events suggest that the dataset already reflects the relevant adjustments. No additional adjustments were applied to avoid double-counting.
+
+TVS Motor's redeemable preference-share distribution was identified but not incorporated into the equity price-return calculation.
+
 ## Key Findings
 
 ### Original Price-Return Analysis
